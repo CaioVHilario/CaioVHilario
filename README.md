@@ -1,21 +1,25 @@
 # Olá, eu sou o Caio Vieira Hilário! 👋
 
-Sou Físico em conclusão de curso pela UFV, em transição de carreira para a área de **Desenvolvimento Backend**.
+Sou **Físico (UFV)** em transição de carreira para **Desenvolvimento Backend**. Utilizo meu background analítico e experiência com sistemas complexos para construir softwares eficientes e escaláveis.
 
-Minha trajetória na Física e em projetos de engenharia (liderando a equipe SAE UFVoa) me deram um forte background em **resolução de problemas complexos**, **análise de dados** e **desenvolvimento de algoritmos**.
-
-Atualmente, estou aplicando essa base analítica para construir soluções de software, com foco principal em **Python**, **APIs** e **Bancos de Dados**.
+Atualmente focado no ecossistema **Python**, desenvolvendo APIs robustas e modelagem de dados avançada.
 
 ---
 
-### 🚀 Tecnologias e Ferramentas
+### 🛠️ Tecnologias e Ferramentas
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+**Backend & APIs:**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+![Alembic](https://img.shields.io/badge/Alembic-6BA539?style=flat-square&logo=python&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+**Dados & Infra:**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
