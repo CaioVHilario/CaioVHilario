@@ -1,7 +1,6 @@
 # Olá, eu sou o Caio Vieira Hilário! 👋
 
-Sou **Físico (UFV)** em transição de carreira para **Desenvolvimento Backend**. Utilizo meu background analítico e experiência com sistemas complexos para construir softwares eficientes e escaláveis.
-
+Sou **Físico (UFV)** em transição de carreira para **Análise de dado**. Utilizo meu background analítico, experiência com sistemas complexos e base estátistica para construir ETL's e analisar dados para buscar soluções.
 Atualmente focado no ecossistema **Python**, desenvolvendo APIs robustas e modelagem de dados avançada.
 
 ---
